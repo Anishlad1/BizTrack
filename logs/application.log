@@ -1,0 +1,25 @@
+[2025-11-30 12:26:31,947] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 12:35:46,618] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 12:37:21,298] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 12:37:40,399] WARNING django.request: Not Found: /favicon.ico
+[2025-11-30 12:38:06,402] WARNING django.request: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+[2025-11-30 12:38:09,276] WARNING django.request: Not Found: /.well-known/appspecific/com.chrome.devtools.json
+[2025-11-30 13:08:51,170] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:11:11,631] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:12:06,578] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:12:26,672] INFO django.utils.autoreload: D:\Python course\Project\backend\settings.py changed, reloading.
+[2025-11-30 13:12:28,912] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:12:50,263] INFO django.utils.autoreload: D:\Python course\Project\backend\settings.py changed, reloading.
+[2025-11-30 13:12:52,756] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:13:28,611] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:15:18,918] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:15:56,944] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:21:09,956] WARNING sales.views: Insufficient stock: Insufficient stock for product 1 (Prod A). Available=5, Requested=100
+[2025-11-30 13:21:09,960] WARNING django.request: Conflict: /api/sales/create/
+[2025-11-30 13:21:10,704] INFO sales.services: Created sale INV20251130-5b69 by user 1
+[2025-11-30 13:24:26,005] WARNING sales.views: Insufficient stock: Insufficient stock for product 1 (Prod A). Available=5, Requested=100
+[2025-11-30 13:24:26,008] WARNING django.request: Conflict: /api/sales/create/
+[2025-11-30 13:24:26,658] INFO sales.services: Created sale INV20251130-985e by user 1
+[2025-11-30 13:36:32,139] INFO django.utils.autoreload: Watching for file changes with StatReloader
+[2025-11-30 13:37:11,560] INFO django.utils.autoreload: D:\Python course\Project\backend\settings.py changed, reloading.
+[2025-11-30 13:37:12,997] INFO django.utils.autoreload: Watching for file changes with StatReloader
